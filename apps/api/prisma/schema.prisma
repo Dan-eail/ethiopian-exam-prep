@@ -1,0 +1,294 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ─── USERS ───────────────────────────────────────────────────────────────────
+
+model User {
+  id              String    @id @default(uuid())
+  email           String    @unique
+  phone           String?   @unique
+  name            String
+  passwordHash    String    @map("password_hash")
+  role            UserRole  @default(STUDENT)
+  grade           Int?      // 11 or 12
+  school          String?
+  region          String?
+  stream          String?   // "natural" | "social"
+  avatarUrl       String?   @map("avatar_url")
+  isVerified      Boolean   @default(false) @map("is_verified")
+  isPremium       Boolean   @default(false) @map("is_premium")
+  premiumUntil    DateTime? @map("premium_until")
+  createdAt       DateTime  @default(now()) @map("created_at")
+  updatedAt       DateTime  @updatedAt @map("updated_at")
+
+  sessions        ExamSession[]
+  answers         StudentAnswer[]
+  progress        SubjectProgress[]
+  aiHints         AiHint[]
+  achievements    UserAchievement[]
+  bookmarks       Bookmark[]
+  studyStreak     StudyStreak?
+
+  @@map("users")
+}
+
+enum UserRole {
+  STUDENT
+  TEACHER
+  ADMIN
+}
+
+// ─── SUBJECTS & QUESTIONS ────────────────────────────────────────────────────
+
+model Subject {
+  id          String  @id @default(uuid())
+  name        String  @unique
+  nameAm      String? @map("name_am")
+  code        String  @unique   // "MATH", "PHYS", "CHEM", "BIO", "ENG", "AMHARIC", "ECON", "HIST", "GEOG", "CIVICS"
+  stream      String  // "natural" | "social" | "both"
+  iconEmoji   String  @default("📚") @map("icon_emoji")
+  color       String  @default("#1D9E75") // hex for UI
+
+  questions   Question[]
+  progress    SubjectProgress[]
+  examSubjects ExamSubject[]
+
+  @@map("subjects")
+}
+
+model Question {
+  id              String        @id @default(uuid())
+  subjectId       String        @map("subject_id")
+  year            Int?          // EUEE year (2000-2024 EC)
+  yearGc          Int?          @map("year_gc") // Gregorian
+  topic           String
+  subtopic        String?
+  difficulty      Difficulty    @default(MEDIUM)
+  questionText    String        @map("question_text") @db.Text
+  questionImageUrl String?      @map("question_image_url")
+  options         Json          // { A: string, B: string, C: string, D: string }
+  correctAnswer   String        @map("correct_answer") // "A" | "B" | "C" | "D"
+  explanation     String?       @db.Text
+  explanationImageUrl String?   @map("explanation_image_url")
+  tags            String[]
+  isVerified      Boolean       @default(false) @map("is_verified")
+  createdAt       DateTime      @default(now()) @map("created_at")
+
+  subject         Subject       @relation(fields: [subjectId], references: [id])
+  answers         StudentAnswer[]
+  hints           AiHint[]
+  examQuestions   ExamQuestion[]
+  bookmarks       Bookmark[]
+
+  @@index([subjectId, topic, difficulty])
+  @@index([year])
+  @@map("questions")
+}
+
+enum Difficulty {
+  EASY
+  MEDIUM
+  HARD
+}
+
+// ─── EXAMS ───────────────────────────────────────────────────────────────────
+
+model Exam {
+  id          String    @id @default(uuid())
+  title       String
+  description String?
+  type        ExamType
+  year        Int?      // for past paper exams
+  stream      String?   // "natural" | "social"
+  duration    Int       // minutes
+  isPublished Boolean   @default(false) @map("is_published")
+  isPremium   Boolean   @default(false) @map("is_premium")
+  createdAt   DateTime  @default(now()) @map("created_at")
+
+  subjects    ExamSubject[]
+  sessions    ExamSession[]
+
+  @@map("exams")
+}
+
+enum ExamType {
+  PAST_PAPER
+  MOCK
+  TOPIC_QUIZ
+  DIAGNOSTIC
+}
+
+model ExamSubject {
+  id        String  @id @default(uuid())
+  examId    String  @map("exam_id")
+  subjectId String  @map("subject_id")
+  order     Int     @default(0)
+
+  exam      Exam    @relation(fields: [examId], references: [id], onDelete: Cascade)
+  subject   Subject @relation(fields: [subjectId], references: [id])
+  questions ExamQuestion[]
+
+  @@map("exam_subjects")
+}
+
+model ExamQuestion {
+  id            String      @id @default(uuid())
+  examSubjectId String      @map("exam_subject_id")
+  questionId    String      @map("question_id")
+  order         Int
+
+  examSubject   ExamSubject @relation(fields: [examSubjectId], references: [id], onDelete: Cascade)
+  question      Question    @relation(fields: [questionId], references: [id])
+
+  @@map("exam_questions")
+}
+
+// ─── SESSIONS & ANSWERS ──────────────────────────────────────────────────────
+
+model ExamSession {
+  id            String        @id @default(uuid())
+  userId        String        @map("user_id")
+  examId        String?       @map("exam_id")
+  status        SessionStatus @default(IN_PROGRESS)
+  score         Float?
+  totalQuestions Int          @map("total_questions")
+  startedAt     DateTime      @default(now()) @map("started_at")
+  completedAt   DateTime?     @map("completed_at")
+  timeSpentSec  Int?          @map("time_spent_sec")
+
+  user          User          @relation(fields: [userId], references: [id])
+  exam          Exam?         @relation(fields: [examId], references: [id])
+  answers       StudentAnswer[]
+
+  @@map("exam_sessions")
+}
+
+enum SessionStatus {
+  IN_PROGRESS
+  COMPLETED
+  ABANDONED
+}
+
+model StudentAnswer {
+  id            String    @id @default(uuid())
+  userId        String    @map("user_id")
+  sessionId     String    @map("session_id")
+  questionId    String    @map("question_id")
+  selectedOption String?  @map("selected_option")  // "A"|"B"|"C"|"D"|null (skipped)
+  isCorrect     Boolean?  @map("is_correct")
+  timeSpentSec  Int?      @map("time_spent_sec")
+  answeredAt    DateTime  @default(now()) @map("answered_at")
+
+  user          User      @relation(fields: [userId], references: [id])
+  session       ExamSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  question      Question  @relation(fields: [questionId], references: [id])
+
+  @@unique([sessionId, questionId])
+  @@map("student_answers")
+}
+
+// ─── PROGRESS & ANALYTICS ────────────────────────────────────────────────────
+
+model SubjectProgress {
+  id                String  @id @default(uuid())
+  userId            String  @map("user_id")
+  subjectId         String  @map("subject_id")
+  totalAttempted    Int     @default(0) @map("total_attempted")
+  totalCorrect      Int     @default(0) @map("total_correct")
+  averageScore      Float   @default(0) @map("average_score")
+  strongTopics      String[] @map("strong_topics")
+  weakTopics        String[] @map("weak_topics")
+  lastPracticed     DateTime? @map("last_practiced")
+
+  user              User    @relation(fields: [userId], references: [id])
+  subject           Subject @relation(fields: [subjectId], references: [id])
+
+  @@unique([userId, subjectId])
+  @@map("subject_progress")
+}
+
+model StudyStreak {
+  id            String    @id @default(uuid())
+  userId        String    @unique @map("user_id")
+  currentStreak Int       @default(0) @map("current_streak")
+  longestStreak Int       @default(0) @map("longest_streak")
+  lastStudied   DateTime? @map("last_studied")
+  totalDays     Int       @default(0) @map("total_days")
+
+  user          User      @relation(fields: [userId], references: [id])
+
+  @@map("study_streaks")
+}
+
+// ─── AI HINTS ────────────────────────────────────────────────────────────────
+
+model AiHint {
+  id            String    @id @default(uuid())
+  userId        String    @map("user_id")
+  questionId    String    @map("question_id")
+  hintType      HintType  @map("hint_type")
+  prompt        String    @db.Text
+  response      String    @db.Text
+  tokensUsed    Int?      @map("tokens_used")
+  createdAt     DateTime  @default(now()) @map("created_at")
+
+  user          User      @relation(fields: [userId], references: [id])
+  question      Question  @relation(fields: [questionId], references: [id])
+
+  @@map("ai_hints")
+}
+
+enum HintType {
+  STEP_HINT       // nudge in right direction
+  FULL_EXPLANATION // complete walkthrough
+  SIMILAR_EXAMPLE  // analogous worked example
+  CONCEPT_REVIEW   // underlying theory recap
+}
+
+// ─── GAMIFICATION ────────────────────────────────────────────────────────────
+
+model Achievement {
+  id          String  @id @default(uuid())
+  key         String  @unique
+  title       String
+  description String
+  iconEmoji   String  @map("icon_emoji")
+  xpReward    Int     @default(0) @map("xp_reward")
+
+  users       UserAchievement[]
+
+  @@map("achievements")
+}
+
+model UserAchievement {
+  id            String    @id @default(uuid())
+  userId        String    @map("user_id")
+  achievementId String    @map("achievement_id")
+  earnedAt      DateTime  @default(now()) @map("earned_at")
+
+  user          User        @relation(fields: [userId], references: [id])
+  achievement   Achievement @relation(fields: [achievementId], references: [id])
+
+  @@unique([userId, achievementId])
+  @@map("user_achievements")
+}
+
+model Bookmark {
+  id          String    @id @default(uuid())
+  userId      String    @map("user_id")
+  questionId  String    @map("question_id")
+  note        String?
+  createdAt   DateTime  @default(now()) @map("created_at")
+
+  user        User      @relation(fields: [userId], references: [id])
+  question    Question  @relation(fields: [questionId], references: [id])
+
+  @@unique([userId, questionId])
+  @@map("bookmarks")
+}
