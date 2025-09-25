@@ -1,0 +1,3084 @@
+{
+  "questions": [
+    {
+      "subject": "Mathematics (Natural)",
+      "yearGc": 2011,
+      "topic": "Geometry",
+      "subtopic": "Subtopic for Geometry 1",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Mathematics (Natural) about Geometry. If parameter A is 21 and parameter B is 30, what is the expected result? (Sample Question #1)",
+      "options": {
+        "A": "Correct Answer for Q1",
+        "B": "Option B (630)",
+        "C": "Option C (-9)",
+        "D": "Option D (9)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Geometry in Mathematics (Natural).",
+      "tags": [
+        "geometry",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Mathematics (Natural)",
+      "yearGc": 2014,
+      "topic": "Algebra",
+      "subtopic": "Subtopic for Algebra 2",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Mathematics (Natural) about Algebra. If parameter A is 44 and parameter B is 39, what is the expected result? (Sample Question #2)",
+      "options": {
+        "A": "Option A (83)",
+        "B": "Option B (1716)",
+        "C": "Option C (5)",
+        "D": "Correct Answer for Q2"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Algebra in Mathematics (Natural).",
+      "tags": [
+        "algebra",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Mathematics (Natural)",
+      "yearGc": 2017,
+      "topic": "Statistics",
+      "subtopic": "Subtopic for Statistics 3",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Mathematics (Natural) about Statistics. If parameter A is 8 and parameter B is 24, what is the expected result? (Sample Question #3)",
+      "options": {
+        "A": "Option A (32)",
+        "B": "Correct Answer for Q3",
+        "C": "Option C (-16)",
+        "D": "Option D (16)"
+      },
+      "correctAnswer": "B",
+      "explanation": "The correct answer is B because it follows the principles of Statistics in Mathematics (Natural).",
+      "tags": [
+        "statistics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Mathematics (Natural)",
+      "yearGc": 2010,
+      "topic": "Geometry",
+      "subtopic": "Subtopic for Geometry 4",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Mathematics (Natural) about Geometry. If parameter A is 34 and parameter B is 48, what is the expected result? (Sample Question #4)",
+      "options": {
+        "A": "Correct Answer for Q4",
+        "B": "Option B (1632)",
+        "C": "Option C (-14)",
+        "D": "Option D (14)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Geometry in Mathematics (Natural).",
+      "tags": [
+        "geometry",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Mathematics (Natural)",
+      "yearGc": 2022,
+      "topic": "Statistics",
+      "subtopic": "Subtopic for Statistics 5",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Mathematics (Natural) about Statistics. If parameter A is 21 and parameter B is 23, what is the expected result? (Sample Question #5)",
+      "options": {
+        "A": "Option A (44)",
+        "B": "Option B (483)",
+        "C": "Correct Answer for Q5",
+        "D": "Option D (2)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Statistics in Mathematics (Natural).",
+      "tags": [
+        "statistics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Mathematics (Natural)",
+      "yearGc": 2018,
+      "topic": "Calculus",
+      "subtopic": "Subtopic for Calculus 6",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Mathematics (Natural) about Calculus. If parameter A is 48 and parameter B is 25, what is the expected result? (Sample Question #6)",
+      "options": {
+        "A": "Option A (73)",
+        "B": "Option B (1200)",
+        "C": "Correct Answer for Q6",
+        "D": "Option D (-23)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Calculus in Mathematics (Natural).",
+      "tags": [
+        "calculus",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Mathematics (Natural)",
+      "yearGc": 2017,
+      "topic": "Calculus",
+      "subtopic": "Subtopic for Calculus 7",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Mathematics (Natural) about Calculus. If parameter A is 21 and parameter B is 10, what is the expected result? (Sample Question #7)",
+      "options": {
+        "A": "Correct Answer for Q7",
+        "B": "Option B (210)",
+        "C": "Option C (11)",
+        "D": "Option D (-11)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Calculus in Mathematics (Natural).",
+      "tags": [
+        "calculus",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Mathematics (Natural)",
+      "yearGc": 2012,
+      "topic": "Calculus",
+      "subtopic": "Subtopic for Calculus 8",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Mathematics (Natural) about Calculus. If parameter A is 42 and parameter B is 24, what is the expected result? (Sample Question #8)",
+      "options": {
+        "A": "Correct Answer for Q8",
+        "B": "Option B (1008)",
+        "C": "Option C (18)",
+        "D": "Option D (-18)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Calculus in Mathematics (Natural).",
+      "tags": [
+        "calculus",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Mathematics (Natural)",
+      "yearGc": 2017,
+      "topic": "Statistics",
+      "subtopic": "Subtopic for Statistics 9",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Mathematics (Natural) about Statistics. If parameter A is 31 and parameter B is 49, what is the expected result? (Sample Question #9)",
+      "options": {
+        "A": "Option A (80)",
+        "B": "Correct Answer for Q9",
+        "C": "Option C (-18)",
+        "D": "Option D (18)"
+      },
+      "correctAnswer": "B",
+      "explanation": "The correct answer is B because it follows the principles of Statistics in Mathematics (Natural).",
+      "tags": [
+        "statistics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Mathematics (Natural)",
+      "yearGc": 2012,
+      "topic": "Geometry",
+      "subtopic": "Subtopic for Geometry 10",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Mathematics (Natural) about Geometry. If parameter A is 17 and parameter B is 41, what is the expected result? (Sample Question #10)",
+      "options": {
+        "A": "Option A (58)",
+        "B": "Option B (697)",
+        "C": "Correct Answer for Q10",
+        "D": "Option D (24)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Geometry in Mathematics (Natural).",
+      "tags": [
+        "geometry",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Mathematics (Natural)",
+      "yearGc": 2020,
+      "topic": "Statistics",
+      "subtopic": "Subtopic for Statistics 11",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Mathematics (Natural) about Statistics. If parameter A is 26 and parameter B is 27, what is the expected result? (Sample Question #11)",
+      "options": {
+        "A": "Option A (53)",
+        "B": "Option B (702)",
+        "C": "Option C (-1)",
+        "D": "Correct Answer for Q11"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Statistics in Mathematics (Natural).",
+      "tags": [
+        "statistics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Mathematics (Natural)",
+      "yearGc": 2023,
+      "topic": "Algebra",
+      "subtopic": "Subtopic for Algebra 12",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Mathematics (Natural) about Algebra. If parameter A is 4 and parameter B is 49, what is the expected result? (Sample Question #12)",
+      "options": {
+        "A": "Option A (53)",
+        "B": "Option B (196)",
+        "C": "Option C (-45)",
+        "D": "Correct Answer for Q12"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Algebra in Mathematics (Natural).",
+      "tags": [
+        "algebra",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Mathematics (Natural)",
+      "yearGc": 2016,
+      "topic": "Statistics",
+      "subtopic": "Subtopic for Statistics 13",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Mathematics (Natural) about Statistics. If parameter A is 7 and parameter B is 20, what is the expected result? (Sample Question #13)",
+      "options": {
+        "A": "Option A (27)",
+        "B": "Correct Answer for Q13",
+        "C": "Option C (-13)",
+        "D": "Option D (13)"
+      },
+      "correctAnswer": "B",
+      "explanation": "The correct answer is B because it follows the principles of Statistics in Mathematics (Natural).",
+      "tags": [
+        "statistics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Mathematics (Natural)",
+      "yearGc": 2023,
+      "topic": "Calculus",
+      "subtopic": "Subtopic for Calculus 14",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Mathematics (Natural) about Calculus. If parameter A is 24 and parameter B is 6, what is the expected result? (Sample Question #14)",
+      "options": {
+        "A": "Option A (30)",
+        "B": "Option B (144)",
+        "C": "Option C (18)",
+        "D": "Correct Answer for Q14"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Calculus in Mathematics (Natural).",
+      "tags": [
+        "calculus",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Mathematics (Social)",
+      "yearGc": 2014,
+      "topic": "Statistics",
+      "subtopic": "Subtopic for Statistics 1",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Mathematics (Social) about Statistics. If parameter A is 39 and parameter B is 4, what is the expected result? (Sample Question #1)",
+      "options": {
+        "A": "Option A (43)",
+        "B": "Option B (156)",
+        "C": "Correct Answer for Q1",
+        "D": "Option D (-35)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Statistics in Mathematics (Social).",
+      "tags": [
+        "statistics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Mathematics (Social)",
+      "yearGc": 2015,
+      "topic": "Probability",
+      "subtopic": "Subtopic for Probability 2",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Mathematics (Social) about Probability. If parameter A is 15 and parameter B is 39, what is the expected result? (Sample Question #2)",
+      "options": {
+        "A": "Option A (54)",
+        "B": "Option B (585)",
+        "C": "Correct Answer for Q2",
+        "D": "Option D (24)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Probability in Mathematics (Social).",
+      "tags": [
+        "probability",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Mathematics (Social)",
+      "yearGc": 2019,
+      "topic": "Algebra",
+      "subtopic": "Subtopic for Algebra 3",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Mathematics (Social) about Algebra. If parameter A is 37 and parameter B is 15, what is the expected result? (Sample Question #3)",
+      "options": {
+        "A": "Correct Answer for Q3",
+        "B": "Option B (555)",
+        "C": "Option C (22)",
+        "D": "Option D (-22)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Algebra in Mathematics (Social).",
+      "tags": [
+        "algebra",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Mathematics (Social)",
+      "yearGc": 2023,
+      "topic": "Algebra",
+      "subtopic": "Subtopic for Algebra 4",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Mathematics (Social) about Algebra. If parameter A is 9 and parameter B is 17, what is the expected result? (Sample Question #4)",
+      "options": {
+        "A": "Option A (26)",
+        "B": "Option B (153)",
+        "C": "Option C (-8)",
+        "D": "Correct Answer for Q4"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Algebra in Mathematics (Social).",
+      "tags": [
+        "algebra",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Mathematics (Social)",
+      "yearGc": 2015,
+      "topic": "Algebra",
+      "subtopic": "Subtopic for Algebra 5",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Mathematics (Social) about Algebra. If parameter A is 14 and parameter B is 18, what is the expected result? (Sample Question #5)",
+      "options": {
+        "A": "Option A (32)",
+        "B": "Option B (252)",
+        "C": "Correct Answer for Q5",
+        "D": "Option D (4)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Algebra in Mathematics (Social).",
+      "tags": [
+        "algebra",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Mathematics (Social)",
+      "yearGc": 2017,
+      "topic": "Algebra",
+      "subtopic": "Subtopic for Algebra 6",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Mathematics (Social) about Algebra. If parameter A is 24 and parameter B is 4, what is the expected result? (Sample Question #6)",
+      "options": {
+        "A": "Option A (28)",
+        "B": "Option B (96)",
+        "C": "Correct Answer for Q6",
+        "D": "Option D (-20)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Algebra in Mathematics (Social).",
+      "tags": [
+        "algebra",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Mathematics (Social)",
+      "yearGc": 2017,
+      "topic": "Business Math",
+      "subtopic": "Subtopic for Business Math 7",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Mathematics (Social) about Business Math. If parameter A is 11 and parameter B is 7, what is the expected result? (Sample Question #7)",
+      "options": {
+        "A": "Option A (18)",
+        "B": "Option B (77)",
+        "C": "Option C (4)",
+        "D": "Correct Answer for Q7"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Business Math in Mathematics (Social).",
+      "tags": [
+        "business-math",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Mathematics (Social)",
+      "yearGc": 2010,
+      "topic": "Probability",
+      "subtopic": "Subtopic for Probability 8",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Mathematics (Social) about Probability. If parameter A is 48 and parameter B is 11, what is the expected result? (Sample Question #8)",
+      "options": {
+        "A": "Option A (59)",
+        "B": "Option B (528)",
+        "C": "Correct Answer for Q8",
+        "D": "Option D (-37)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Probability in Mathematics (Social).",
+      "tags": [
+        "probability",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Mathematics (Social)",
+      "yearGc": 2013,
+      "topic": "Statistics",
+      "subtopic": "Subtopic for Statistics 9",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Mathematics (Social) about Statistics. If parameter A is 40 and parameter B is 23, what is the expected result? (Sample Question #9)",
+      "options": {
+        "A": "Correct Answer for Q9",
+        "B": "Option B (920)",
+        "C": "Option C (17)",
+        "D": "Option D (-17)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Statistics in Mathematics (Social).",
+      "tags": [
+        "statistics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Mathematics (Social)",
+      "yearGc": 2021,
+      "topic": "Probability",
+      "subtopic": "Subtopic for Probability 10",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Mathematics (Social) about Probability. If parameter A is 26 and parameter B is 49, what is the expected result? (Sample Question #10)",
+      "options": {
+        "A": "Correct Answer for Q10",
+        "B": "Option B (1274)",
+        "C": "Option C (-23)",
+        "D": "Option D (23)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Probability in Mathematics (Social).",
+      "tags": [
+        "probability",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Mathematics (Social)",
+      "yearGc": 2013,
+      "topic": "Algebra",
+      "subtopic": "Subtopic for Algebra 11",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Mathematics (Social) about Algebra. If parameter A is 39 and parameter B is 21, what is the expected result? (Sample Question #11)",
+      "options": {
+        "A": "Correct Answer for Q11",
+        "B": "Option B (819)",
+        "C": "Option C (18)",
+        "D": "Option D (-18)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Algebra in Mathematics (Social).",
+      "tags": [
+        "algebra",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Mathematics (Social)",
+      "yearGc": 2023,
+      "topic": "Statistics",
+      "subtopic": "Subtopic for Statistics 12",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Mathematics (Social) about Statistics. If parameter A is 21 and parameter B is 46, what is the expected result? (Sample Question #12)",
+      "options": {
+        "A": "Option A (67)",
+        "B": "Correct Answer for Q12",
+        "C": "Option C (-25)",
+        "D": "Option D (25)"
+      },
+      "correctAnswer": "B",
+      "explanation": "The correct answer is B because it follows the principles of Statistics in Mathematics (Social).",
+      "tags": [
+        "statistics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Mathematics (Social)",
+      "yearGc": 2019,
+      "topic": "Business Math",
+      "subtopic": "Subtopic for Business Math 13",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Mathematics (Social) about Business Math. If parameter A is 3 and parameter B is 34, what is the expected result? (Sample Question #13)",
+      "options": {
+        "A": "Correct Answer for Q13",
+        "B": "Option B (102)",
+        "C": "Option C (-31)",
+        "D": "Option D (31)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Business Math in Mathematics (Social).",
+      "tags": [
+        "business-math",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Mathematics (Social)",
+      "yearGc": 2018,
+      "topic": "Algebra",
+      "subtopic": "Subtopic for Algebra 14",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Mathematics (Social) about Algebra. If parameter A is 12 and parameter B is 43, what is the expected result? (Sample Question #14)",
+      "options": {
+        "A": "Correct Answer for Q14",
+        "B": "Option B (516)",
+        "C": "Option C (-31)",
+        "D": "Option D (31)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Algebra in Mathematics (Social).",
+      "tags": [
+        "algebra",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Physics",
+      "yearGc": 2016,
+      "topic": "Mechanics",
+      "subtopic": "Subtopic for Mechanics 1",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Physics about Mechanics. If parameter A is 50 and parameter B is 15, what is the expected result? (Sample Question #1)",
+      "options": {
+        "A": "Correct Answer for Q1",
+        "B": "Option B (750)",
+        "C": "Option C (35)",
+        "D": "Option D (-35)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Mechanics in Physics.",
+      "tags": [
+        "mechanics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Physics",
+      "yearGc": 2015,
+      "topic": "Electromagnetism",
+      "subtopic": "Subtopic for Electromagnetism 2",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Physics about Electromagnetism. If parameter A is 43 and parameter B is 11, what is the expected result? (Sample Question #2)",
+      "options": {
+        "A": "Correct Answer for Q2",
+        "B": "Option B (473)",
+        "C": "Option C (32)",
+        "D": "Option D (-32)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Electromagnetism in Physics.",
+      "tags": [
+        "electromagnetism",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Physics",
+      "yearGc": 2023,
+      "topic": "Electromagnetism",
+      "subtopic": "Subtopic for Electromagnetism 3",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Physics about Electromagnetism. If parameter A is 37 and parameter B is 48, what is the expected result? (Sample Question #3)",
+      "options": {
+        "A": "Option A (85)",
+        "B": "Option B (1776)",
+        "C": "Option C (-11)",
+        "D": "Correct Answer for Q3"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Electromagnetism in Physics.",
+      "tags": [
+        "electromagnetism",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Physics",
+      "yearGc": 2010,
+      "topic": "Electromagnetism",
+      "subtopic": "Subtopic for Electromagnetism 4",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Physics about Electromagnetism. If parameter A is 47 and parameter B is 43, what is the expected result? (Sample Question #4)",
+      "options": {
+        "A": "Correct Answer for Q4",
+        "B": "Option B (2021)",
+        "C": "Option C (4)",
+        "D": "Option D (-4)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Electromagnetism in Physics.",
+      "tags": [
+        "electromagnetism",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Physics",
+      "yearGc": 2020,
+      "topic": "Electromagnetism",
+      "subtopic": "Subtopic for Electromagnetism 5",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Physics about Electromagnetism. If parameter A is 29 and parameter B is 14, what is the expected result? (Sample Question #5)",
+      "options": {
+        "A": "Option A (43)",
+        "B": "Option B (406)",
+        "C": "Correct Answer for Q5",
+        "D": "Option D (-15)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Electromagnetism in Physics.",
+      "tags": [
+        "electromagnetism",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Physics",
+      "yearGc": 2022,
+      "topic": "Thermodynamics",
+      "subtopic": "Subtopic for Thermodynamics 6",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Physics about Thermodynamics. If parameter A is 2 and parameter B is 4, what is the expected result? (Sample Question #6)",
+      "options": {
+        "A": "Correct Answer for Q6",
+        "B": "Option B (8)",
+        "C": "Option C (-2)",
+        "D": "Option D (2)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Thermodynamics in Physics.",
+      "tags": [
+        "thermodynamics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Physics",
+      "yearGc": 2010,
+      "topic": "Mechanics",
+      "subtopic": "Subtopic for Mechanics 7",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Physics about Mechanics. If parameter A is 37 and parameter B is 41, what is the expected result? (Sample Question #7)",
+      "options": {
+        "A": "Option A (78)",
+        "B": "Correct Answer for Q7",
+        "C": "Option C (-4)",
+        "D": "Option D (4)"
+      },
+      "correctAnswer": "B",
+      "explanation": "The correct answer is B because it follows the principles of Mechanics in Physics.",
+      "tags": [
+        "mechanics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Physics",
+      "yearGc": 2022,
+      "topic": "Thermodynamics",
+      "subtopic": "Subtopic for Thermodynamics 8",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Physics about Thermodynamics. If parameter A is 8 and parameter B is 41, what is the expected result? (Sample Question #8)",
+      "options": {
+        "A": "Option A (49)",
+        "B": "Option B (328)",
+        "C": "Option C (-33)",
+        "D": "Correct Answer for Q8"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Thermodynamics in Physics.",
+      "tags": [
+        "thermodynamics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Physics",
+      "yearGc": 2022,
+      "topic": "Electromagnetism",
+      "subtopic": "Subtopic for Electromagnetism 9",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Physics about Electromagnetism. If parameter A is 34 and parameter B is 32, what is the expected result? (Sample Question #9)",
+      "options": {
+        "A": "Option A (66)",
+        "B": "Option B (1088)",
+        "C": "Correct Answer for Q9",
+        "D": "Option D (-2)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Electromagnetism in Physics.",
+      "tags": [
+        "electromagnetism",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Physics",
+      "yearGc": 2013,
+      "topic": "Mechanics",
+      "subtopic": "Subtopic for Mechanics 10",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Physics about Mechanics. If parameter A is 15 and parameter B is 41, what is the expected result? (Sample Question #10)",
+      "options": {
+        "A": "Option A (56)",
+        "B": "Option B (615)",
+        "C": "Option C (-26)",
+        "D": "Correct Answer for Q10"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Mechanics in Physics.",
+      "tags": [
+        "mechanics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Physics",
+      "yearGc": 2011,
+      "topic": "Mechanics",
+      "subtopic": "Subtopic for Mechanics 11",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Physics about Mechanics. If parameter A is 27 and parameter B is 22, what is the expected result? (Sample Question #11)",
+      "options": {
+        "A": "Option A (49)",
+        "B": "Option B (594)",
+        "C": "Correct Answer for Q11",
+        "D": "Option D (-5)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Mechanics in Physics.",
+      "tags": [
+        "mechanics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Physics",
+      "yearGc": 2012,
+      "topic": "Mechanics",
+      "subtopic": "Subtopic for Mechanics 12",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Physics about Mechanics. If parameter A is 38 and parameter B is 15, what is the expected result? (Sample Question #12)",
+      "options": {
+        "A": "Correct Answer for Q12",
+        "B": "Option B (570)",
+        "C": "Option C (23)",
+        "D": "Option D (-23)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Mechanics in Physics.",
+      "tags": [
+        "mechanics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Physics",
+      "yearGc": 2017,
+      "topic": "Mechanics",
+      "subtopic": "Subtopic for Mechanics 13",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Physics about Mechanics. If parameter A is 39 and parameter B is 30, what is the expected result? (Sample Question #13)",
+      "options": {
+        "A": "Correct Answer for Q13",
+        "B": "Option B (1170)",
+        "C": "Option C (9)",
+        "D": "Option D (-9)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Mechanics in Physics.",
+      "tags": [
+        "mechanics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Physics",
+      "yearGc": 2012,
+      "topic": "Mechanics",
+      "subtopic": "Subtopic for Mechanics 14",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Physics about Mechanics. If parameter A is 27 and parameter B is 30, what is the expected result? (Sample Question #14)",
+      "options": {
+        "A": "Option A (57)",
+        "B": "Option B (810)",
+        "C": "Correct Answer for Q14",
+        "D": "Option D (3)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Mechanics in Physics.",
+      "tags": [
+        "mechanics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "yearGc": 2021,
+      "topic": "Analytical",
+      "subtopic": "Subtopic for Analytical 1",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Chemistry about Analytical. If parameter A is 40 and parameter B is 13, what is the expected result? (Sample Question #1)",
+      "options": {
+        "A": "Option A (53)",
+        "B": "Option B (520)",
+        "C": "Option C (27)",
+        "D": "Correct Answer for Q1"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Analytical in Chemistry.",
+      "tags": [
+        "analytical",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "yearGc": 2022,
+      "topic": "Analytical",
+      "subtopic": "Subtopic for Analytical 2",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Chemistry about Analytical. If parameter A is 28 and parameter B is 37, what is the expected result? (Sample Question #2)",
+      "options": {
+        "A": "Correct Answer for Q2",
+        "B": "Option B (1036)",
+        "C": "Option C (-9)",
+        "D": "Option D (9)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Analytical in Chemistry.",
+      "tags": [
+        "analytical",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "yearGc": 2022,
+      "topic": "Inorganic",
+      "subtopic": "Subtopic for Inorganic 3",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Chemistry about Inorganic. If parameter A is 27 and parameter B is 31, what is the expected result? (Sample Question #3)",
+      "options": {
+        "A": "Option A (58)",
+        "B": "Option B (837)",
+        "C": "Correct Answer for Q3",
+        "D": "Option D (4)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Inorganic in Chemistry.",
+      "tags": [
+        "inorganic",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "yearGc": 2020,
+      "topic": "Organic",
+      "subtopic": "Subtopic for Organic 4",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Chemistry about Organic. If parameter A is 4 and parameter B is 32, what is the expected result? (Sample Question #4)",
+      "options": {
+        "A": "Option A (36)",
+        "B": "Correct Answer for Q4",
+        "C": "Option C (-28)",
+        "D": "Option D (28)"
+      },
+      "correctAnswer": "B",
+      "explanation": "The correct answer is B because it follows the principles of Organic in Chemistry.",
+      "tags": [
+        "organic",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "yearGc": 2013,
+      "topic": "Organic",
+      "subtopic": "Subtopic for Organic 5",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Chemistry about Organic. If parameter A is 35 and parameter B is 50, what is the expected result? (Sample Question #5)",
+      "options": {
+        "A": "Correct Answer for Q5",
+        "B": "Option B (1750)",
+        "C": "Option C (-15)",
+        "D": "Option D (15)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Organic in Chemistry.",
+      "tags": [
+        "organic",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "yearGc": 2017,
+      "topic": "Analytical",
+      "subtopic": "Subtopic for Analytical 6",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Chemistry about Analytical. If parameter A is 17 and parameter B is 5, what is the expected result? (Sample Question #6)",
+      "options": {
+        "A": "Option A (22)",
+        "B": "Option B (85)",
+        "C": "Correct Answer for Q6",
+        "D": "Option D (-12)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Analytical in Chemistry.",
+      "tags": [
+        "analytical",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "yearGc": 2017,
+      "topic": "Analytical",
+      "subtopic": "Subtopic for Analytical 7",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Chemistry about Analytical. If parameter A is 43 and parameter B is 7, what is the expected result? (Sample Question #7)",
+      "options": {
+        "A": "Option A (50)",
+        "B": "Correct Answer for Q7",
+        "C": "Option C (36)",
+        "D": "Option D (-36)"
+      },
+      "correctAnswer": "B",
+      "explanation": "The correct answer is B because it follows the principles of Analytical in Chemistry.",
+      "tags": [
+        "analytical",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "yearGc": 2018,
+      "topic": "Organic",
+      "subtopic": "Subtopic for Organic 8",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Chemistry about Organic. If parameter A is 18 and parameter B is 2, what is the expected result? (Sample Question #8)",
+      "options": {
+        "A": "Option A (20)",
+        "B": "Correct Answer for Q8",
+        "C": "Option C (16)",
+        "D": "Option D (-16)"
+      },
+      "correctAnswer": "B",
+      "explanation": "The correct answer is B because it follows the principles of Organic in Chemistry.",
+      "tags": [
+        "organic",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "yearGc": 2021,
+      "topic": "Organic",
+      "subtopic": "Subtopic for Organic 9",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Chemistry about Organic. If parameter A is 30 and parameter B is 4, what is the expected result? (Sample Question #9)",
+      "options": {
+        "A": "Correct Answer for Q9",
+        "B": "Option B (120)",
+        "C": "Option C (26)",
+        "D": "Option D (-26)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Organic in Chemistry.",
+      "tags": [
+        "organic",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "yearGc": 2014,
+      "topic": "Analytical",
+      "subtopic": "Subtopic for Analytical 10",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Chemistry about Analytical. If parameter A is 23 and parameter B is 2, what is the expected result? (Sample Question #10)",
+      "options": {
+        "A": "Option A (25)",
+        "B": "Option B (46)",
+        "C": "Option C (21)",
+        "D": "Correct Answer for Q10"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Analytical in Chemistry.",
+      "tags": [
+        "analytical",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "yearGc": 2015,
+      "topic": "Analytical",
+      "subtopic": "Subtopic for Analytical 11",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Chemistry about Analytical. If parameter A is 29 and parameter B is 38, what is the expected result? (Sample Question #11)",
+      "options": {
+        "A": "Correct Answer for Q11",
+        "B": "Option B (1102)",
+        "C": "Option C (-9)",
+        "D": "Option D (9)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Analytical in Chemistry.",
+      "tags": [
+        "analytical",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "yearGc": 2011,
+      "topic": "Analytical",
+      "subtopic": "Subtopic for Analytical 12",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Chemistry about Analytical. If parameter A is 47 and parameter B is 15, what is the expected result? (Sample Question #12)",
+      "options": {
+        "A": "Correct Answer for Q12",
+        "B": "Option B (705)",
+        "C": "Option C (32)",
+        "D": "Option D (-32)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Analytical in Chemistry.",
+      "tags": [
+        "analytical",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "yearGc": 2020,
+      "topic": "Organic",
+      "subtopic": "Subtopic for Organic 13",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Chemistry about Organic. If parameter A is 36 and parameter B is 26, what is the expected result? (Sample Question #13)",
+      "options": {
+        "A": "Option A (62)",
+        "B": "Option B (936)",
+        "C": "Correct Answer for Q13",
+        "D": "Option D (-10)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Organic in Chemistry.",
+      "tags": [
+        "organic",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Chemistry",
+      "yearGc": 2017,
+      "topic": "Organic",
+      "subtopic": "Subtopic for Organic 14",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Chemistry about Organic. If parameter A is 41 and parameter B is 45, what is the expected result? (Sample Question #14)",
+      "options": {
+        "A": "Correct Answer for Q14",
+        "B": "Option B (1845)",
+        "C": "Option C (-4)",
+        "D": "Option D (4)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Organic in Chemistry.",
+      "tags": [
+        "organic",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Biology",
+      "yearGc": 2021,
+      "topic": "Ecology",
+      "subtopic": "Subtopic for Ecology 1",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Biology about Ecology. If parameter A is 50 and parameter B is 27, what is the expected result? (Sample Question #1)",
+      "options": {
+        "A": "Option A (77)",
+        "B": "Correct Answer for Q1",
+        "C": "Option C (23)",
+        "D": "Option D (-23)"
+      },
+      "correctAnswer": "B",
+      "explanation": "The correct answer is B because it follows the principles of Ecology in Biology.",
+      "tags": [
+        "ecology",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Biology",
+      "yearGc": 2017,
+      "topic": "Genetics",
+      "subtopic": "Subtopic for Genetics 2",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Biology about Genetics. If parameter A is 32 and parameter B is 27, what is the expected result? (Sample Question #2)",
+      "options": {
+        "A": "Option A (59)",
+        "B": "Option B (864)",
+        "C": "Option C (5)",
+        "D": "Correct Answer for Q2"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Genetics in Biology.",
+      "tags": [
+        "genetics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Biology",
+      "yearGc": 2010,
+      "topic": "Genetics",
+      "subtopic": "Subtopic for Genetics 3",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Biology about Genetics. If parameter A is 2 and parameter B is 11, what is the expected result? (Sample Question #3)",
+      "options": {
+        "A": "Option A (13)",
+        "B": "Option B (22)",
+        "C": "Correct Answer for Q3",
+        "D": "Option D (9)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Genetics in Biology.",
+      "tags": [
+        "genetics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Biology",
+      "yearGc": 2010,
+      "topic": "Human Anatomy",
+      "subtopic": "Subtopic for Human Anatomy 4",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Biology about Human Anatomy. If parameter A is 48 and parameter B is 9, what is the expected result? (Sample Question #4)",
+      "options": {
+        "A": "Correct Answer for Q4",
+        "B": "Option B (432)",
+        "C": "Option C (39)",
+        "D": "Option D (-39)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Human Anatomy in Biology.",
+      "tags": [
+        "human-anatomy",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Biology",
+      "yearGc": 2015,
+      "topic": "Human Anatomy",
+      "subtopic": "Subtopic for Human Anatomy 5",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Biology about Human Anatomy. If parameter A is 43 and parameter B is 33, what is the expected result? (Sample Question #5)",
+      "options": {
+        "A": "Option A (76)",
+        "B": "Option B (1419)",
+        "C": "Option C (10)",
+        "D": "Correct Answer for Q5"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Human Anatomy in Biology.",
+      "tags": [
+        "human-anatomy",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Biology",
+      "yearGc": 2015,
+      "topic": "Ecology",
+      "subtopic": "Subtopic for Ecology 6",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Biology about Ecology. If parameter A is 5 and parameter B is 35, what is the expected result? (Sample Question #6)",
+      "options": {
+        "A": "Option A (40)",
+        "B": "Option B (175)",
+        "C": "Option C (-30)",
+        "D": "Correct Answer for Q6"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Ecology in Biology.",
+      "tags": [
+        "ecology",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Biology",
+      "yearGc": 2011,
+      "topic": "Genetics",
+      "subtopic": "Subtopic for Genetics 7",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Biology about Genetics. If parameter A is 4 and parameter B is 39, what is the expected result? (Sample Question #7)",
+      "options": {
+        "A": "Option A (43)",
+        "B": "Option B (156)",
+        "C": "Correct Answer for Q7",
+        "D": "Option D (35)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Genetics in Biology.",
+      "tags": [
+        "genetics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Biology",
+      "yearGc": 2021,
+      "topic": "Genetics",
+      "subtopic": "Subtopic for Genetics 8",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Biology about Genetics. If parameter A is 44 and parameter B is 2, what is the expected result? (Sample Question #8)",
+      "options": {
+        "A": "Option A (46)",
+        "B": "Option B (88)",
+        "C": "Option C (42)",
+        "D": "Correct Answer for Q8"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Genetics in Biology.",
+      "tags": [
+        "genetics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Biology",
+      "yearGc": 2013,
+      "topic": "Genetics",
+      "subtopic": "Subtopic for Genetics 9",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Biology about Genetics. If parameter A is 38 and parameter B is 8, what is the expected result? (Sample Question #9)",
+      "options": {
+        "A": "Option A (46)",
+        "B": "Option B (304)",
+        "C": "Option C (30)",
+        "D": "Correct Answer for Q9"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Genetics in Biology.",
+      "tags": [
+        "genetics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Biology",
+      "yearGc": 2015,
+      "topic": "Cell Biology",
+      "subtopic": "Subtopic for Cell Biology 10",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Biology about Cell Biology. If parameter A is 49 and parameter B is 5, what is the expected result? (Sample Question #10)",
+      "options": {
+        "A": "Option A (54)",
+        "B": "Option B (245)",
+        "C": "Option C (44)",
+        "D": "Correct Answer for Q10"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Cell Biology in Biology.",
+      "tags": [
+        "cell-biology",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Biology",
+      "yearGc": 2013,
+      "topic": "Genetics",
+      "subtopic": "Subtopic for Genetics 11",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Biology about Genetics. If parameter A is 40 and parameter B is 31, what is the expected result? (Sample Question #11)",
+      "options": {
+        "A": "Option A (71)",
+        "B": "Option B (1240)",
+        "C": "Correct Answer for Q11",
+        "D": "Option D (-9)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Genetics in Biology.",
+      "tags": [
+        "genetics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Biology",
+      "yearGc": 2017,
+      "topic": "Cell Biology",
+      "subtopic": "Subtopic for Cell Biology 12",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Biology about Cell Biology. If parameter A is 17 and parameter B is 47, what is the expected result? (Sample Question #12)",
+      "options": {
+        "A": "Correct Answer for Q12",
+        "B": "Option B (799)",
+        "C": "Option C (-30)",
+        "D": "Option D (30)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Cell Biology in Biology.",
+      "tags": [
+        "cell-biology",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Biology",
+      "yearGc": 2021,
+      "topic": "Ecology",
+      "subtopic": "Subtopic for Ecology 13",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Biology about Ecology. If parameter A is 35 and parameter B is 40, what is the expected result? (Sample Question #13)",
+      "options": {
+        "A": "Option A (75)",
+        "B": "Option B (1400)",
+        "C": "Correct Answer for Q13",
+        "D": "Option D (5)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Ecology in Biology.",
+      "tags": [
+        "ecology",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Biology",
+      "yearGc": 2019,
+      "topic": "Genetics",
+      "subtopic": "Subtopic for Genetics 14",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Biology about Genetics. If parameter A is 4 and parameter B is 26, what is the expected result? (Sample Question #14)",
+      "options": {
+        "A": "Option A (30)",
+        "B": "Option B (104)",
+        "C": "Option C (-22)",
+        "D": "Correct Answer for Q14"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Genetics in Biology.",
+      "tags": [
+        "genetics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "English",
+      "yearGc": 2014,
+      "topic": "Vocabulary",
+      "subtopic": "Subtopic for Vocabulary 1",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for English about Vocabulary. If parameter A is 11 and parameter B is 35, what is the expected result? (Sample Question #1)",
+      "options": {
+        "A": "Option A (46)",
+        "B": "Option B (385)",
+        "C": "Correct Answer for Q1",
+        "D": "Option D (24)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Vocabulary in English.",
+      "tags": [
+        "vocabulary",
+        "mock"
+      ]
+    },
+    {
+      "subject": "English",
+      "yearGc": 2023,
+      "topic": "Reading",
+      "subtopic": "Subtopic for Reading 2",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for English about Reading. If parameter A is 9 and parameter B is 40, what is the expected result? (Sample Question #2)",
+      "options": {
+        "A": "Option A (49)",
+        "B": "Option B (360)",
+        "C": "Option C (-31)",
+        "D": "Correct Answer for Q2"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Reading in English.",
+      "tags": [
+        "reading",
+        "mock"
+      ]
+    },
+    {
+      "subject": "English",
+      "yearGc": 2011,
+      "topic": "Writing",
+      "subtopic": "Subtopic for Writing 3",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for English about Writing. If parameter A is 42 and parameter B is 42, what is the expected result? (Sample Question #3)",
+      "options": {
+        "A": "Correct Answer for Q3",
+        "B": "Option B (1764)",
+        "C": "Option C (0)",
+        "D": "Option D (0)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Writing in English.",
+      "tags": [
+        "writing",
+        "mock"
+      ]
+    },
+    {
+      "subject": "English",
+      "yearGc": 2017,
+      "topic": "Vocabulary",
+      "subtopic": "Subtopic for Vocabulary 4",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for English about Vocabulary. If parameter A is 22 and parameter B is 1, what is the expected result? (Sample Question #4)",
+      "options": {
+        "A": "Option A (23)",
+        "B": "Option B (22)",
+        "C": "Correct Answer for Q4",
+        "D": "Option D (-21)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Vocabulary in English.",
+      "tags": [
+        "vocabulary",
+        "mock"
+      ]
+    },
+    {
+      "subject": "English",
+      "yearGc": 2013,
+      "topic": "Vocabulary",
+      "subtopic": "Subtopic for Vocabulary 5",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for English about Vocabulary. If parameter A is 18 and parameter B is 36, what is the expected result? (Sample Question #5)",
+      "options": {
+        "A": "Option A (54)",
+        "B": "Option B (648)",
+        "C": "Option C (-18)",
+        "D": "Correct Answer for Q5"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Vocabulary in English.",
+      "tags": [
+        "vocabulary",
+        "mock"
+      ]
+    },
+    {
+      "subject": "English",
+      "yearGc": 2021,
+      "topic": "Grammar",
+      "subtopic": "Subtopic for Grammar 6",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for English about Grammar. If parameter A is 36 and parameter B is 27, what is the expected result? (Sample Question #6)",
+      "options": {
+        "A": "Option A (63)",
+        "B": "Correct Answer for Q6",
+        "C": "Option C (9)",
+        "D": "Option D (-9)"
+      },
+      "correctAnswer": "B",
+      "explanation": "The correct answer is B because it follows the principles of Grammar in English.",
+      "tags": [
+        "grammar",
+        "mock"
+      ]
+    },
+    {
+      "subject": "English",
+      "yearGc": 2014,
+      "topic": "Vocabulary",
+      "subtopic": "Subtopic for Vocabulary 7",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for English about Vocabulary. If parameter A is 32 and parameter B is 7, what is the expected result? (Sample Question #7)",
+      "options": {
+        "A": "Option A (39)",
+        "B": "Correct Answer for Q7",
+        "C": "Option C (25)",
+        "D": "Option D (-25)"
+      },
+      "correctAnswer": "B",
+      "explanation": "The correct answer is B because it follows the principles of Vocabulary in English.",
+      "tags": [
+        "vocabulary",
+        "mock"
+      ]
+    },
+    {
+      "subject": "English",
+      "yearGc": 2023,
+      "topic": "Writing",
+      "subtopic": "Subtopic for Writing 8",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for English about Writing. If parameter A is 15 and parameter B is 8, what is the expected result? (Sample Question #8)",
+      "options": {
+        "A": "Option A (23)",
+        "B": "Option B (120)",
+        "C": "Option C (7)",
+        "D": "Correct Answer for Q8"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Writing in English.",
+      "tags": [
+        "writing",
+        "mock"
+      ]
+    },
+    {
+      "subject": "English",
+      "yearGc": 2014,
+      "topic": "Reading",
+      "subtopic": "Subtopic for Reading 9",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for English about Reading. If parameter A is 50 and parameter B is 35, what is the expected result? (Sample Question #9)",
+      "options": {
+        "A": "Option A (85)",
+        "B": "Correct Answer for Q9",
+        "C": "Option C (15)",
+        "D": "Option D (-15)"
+      },
+      "correctAnswer": "B",
+      "explanation": "The correct answer is B because it follows the principles of Reading in English.",
+      "tags": [
+        "reading",
+        "mock"
+      ]
+    },
+    {
+      "subject": "English",
+      "yearGc": 2018,
+      "topic": "Vocabulary",
+      "subtopic": "Subtopic for Vocabulary 10",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for English about Vocabulary. If parameter A is 22 and parameter B is 17, what is the expected result? (Sample Question #10)",
+      "options": {
+        "A": "Option A (39)",
+        "B": "Option B (374)",
+        "C": "Option C (5)",
+        "D": "Correct Answer for Q10"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Vocabulary in English.",
+      "tags": [
+        "vocabulary",
+        "mock"
+      ]
+    },
+    {
+      "subject": "English",
+      "yearGc": 2010,
+      "topic": "Reading",
+      "subtopic": "Subtopic for Reading 11",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for English about Reading. If parameter A is 18 and parameter B is 7, what is the expected result? (Sample Question #11)",
+      "options": {
+        "A": "Option A (25)",
+        "B": "Correct Answer for Q11",
+        "C": "Option C (11)",
+        "D": "Option D (-11)"
+      },
+      "correctAnswer": "B",
+      "explanation": "The correct answer is B because it follows the principles of Reading in English.",
+      "tags": [
+        "reading",
+        "mock"
+      ]
+    },
+    {
+      "subject": "English",
+      "yearGc": 2020,
+      "topic": "Reading",
+      "subtopic": "Subtopic for Reading 12",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for English about Reading. If parameter A is 47 and parameter B is 3, what is the expected result? (Sample Question #12)",
+      "options": {
+        "A": "Option A (50)",
+        "B": "Option B (141)",
+        "C": "Option C (44)",
+        "D": "Correct Answer for Q12"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Reading in English.",
+      "tags": [
+        "reading",
+        "mock"
+      ]
+    },
+    {
+      "subject": "English",
+      "yearGc": 2018,
+      "topic": "Reading",
+      "subtopic": "Subtopic for Reading 13",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for English about Reading. If parameter A is 21 and parameter B is 1, what is the expected result? (Sample Question #13)",
+      "options": {
+        "A": "Correct Answer for Q13",
+        "B": "Option B (21)",
+        "C": "Option C (20)",
+        "D": "Option D (-20)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Reading in English.",
+      "tags": [
+        "reading",
+        "mock"
+      ]
+    },
+    {
+      "subject": "English",
+      "yearGc": 2022,
+      "topic": "Reading",
+      "subtopic": "Subtopic for Reading 14",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for English about Reading. If parameter A is 35 and parameter B is 31, what is the expected result? (Sample Question #14)",
+      "options": {
+        "A": "Correct Answer for Q14",
+        "B": "Option B (1085)",
+        "C": "Option C (4)",
+        "D": "Option D (-4)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Reading in English.",
+      "tags": [
+        "reading",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Amharic",
+      "yearGc": 2014,
+      "topic": "Vocabulary",
+      "subtopic": "Subtopic for Vocabulary 1",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Amharic about Vocabulary. If parameter A is 25 and parameter B is 36, what is the expected result? (Sample Question #1)",
+      "options": {
+        "A": "Option A (61)",
+        "B": "Option B (900)",
+        "C": "Correct Answer for Q1",
+        "D": "Option D (11)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Vocabulary in Amharic.",
+      "tags": [
+        "vocabulary",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Amharic",
+      "yearGc": 2018,
+      "topic": "Reading",
+      "subtopic": "Subtopic for Reading 2",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Amharic about Reading. If parameter A is 16 and parameter B is 4, what is the expected result? (Sample Question #2)",
+      "options": {
+        "A": "Option A (20)",
+        "B": "Option B (64)",
+        "C": "Correct Answer for Q2",
+        "D": "Option D (-12)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Reading in Amharic.",
+      "tags": [
+        "reading",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Amharic",
+      "yearGc": 2022,
+      "topic": "Literature",
+      "subtopic": "Subtopic for Literature 3",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Amharic about Literature. If parameter A is 6 and parameter B is 21, what is the expected result? (Sample Question #3)",
+      "options": {
+        "A": "Option A (27)",
+        "B": "Correct Answer for Q3",
+        "C": "Option C (-15)",
+        "D": "Option D (15)"
+      },
+      "correctAnswer": "B",
+      "explanation": "The correct answer is B because it follows the principles of Literature in Amharic.",
+      "tags": [
+        "literature",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Amharic",
+      "yearGc": 2019,
+      "topic": "Vocabulary",
+      "subtopic": "Subtopic for Vocabulary 4",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Amharic about Vocabulary. If parameter A is 44 and parameter B is 31, what is the expected result? (Sample Question #4)",
+      "options": {
+        "A": "Correct Answer for Q4",
+        "B": "Option B (1364)",
+        "C": "Option C (13)",
+        "D": "Option D (-13)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Vocabulary in Amharic.",
+      "tags": [
+        "vocabulary",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Amharic",
+      "yearGc": 2017,
+      "topic": "Vocabulary",
+      "subtopic": "Subtopic for Vocabulary 5",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Amharic about Vocabulary. If parameter A is 36 and parameter B is 19, what is the expected result? (Sample Question #5)",
+      "options": {
+        "A": "Option A (55)",
+        "B": "Option B (684)",
+        "C": "Option C (17)",
+        "D": "Correct Answer for Q5"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Vocabulary in Amharic.",
+      "tags": [
+        "vocabulary",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Amharic",
+      "yearGc": 2013,
+      "topic": "Vocabulary",
+      "subtopic": "Subtopic for Vocabulary 6",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Amharic about Vocabulary. If parameter A is 5 and parameter B is 35, what is the expected result? (Sample Question #6)",
+      "options": {
+        "A": "Option A (40)",
+        "B": "Option B (175)",
+        "C": "Correct Answer for Q6",
+        "D": "Option D (30)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Vocabulary in Amharic.",
+      "tags": [
+        "vocabulary",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Amharic",
+      "yearGc": 2020,
+      "topic": "Literature",
+      "subtopic": "Subtopic for Literature 7",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Amharic about Literature. If parameter A is 4 and parameter B is 12, what is the expected result? (Sample Question #7)",
+      "options": {
+        "A": "Option A (16)",
+        "B": "Option B (48)",
+        "C": "Correct Answer for Q7",
+        "D": "Option D (8)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Literature in Amharic.",
+      "tags": [
+        "literature",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Amharic",
+      "yearGc": 2015,
+      "topic": "Vocabulary",
+      "subtopic": "Subtopic for Vocabulary 8",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Amharic about Vocabulary. If parameter A is 9 and parameter B is 31, what is the expected result? (Sample Question #8)",
+      "options": {
+        "A": "Correct Answer for Q8",
+        "B": "Option B (279)",
+        "C": "Option C (-22)",
+        "D": "Option D (22)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Vocabulary in Amharic.",
+      "tags": [
+        "vocabulary",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Amharic",
+      "yearGc": 2022,
+      "topic": "Literature",
+      "subtopic": "Subtopic for Literature 9",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Amharic about Literature. If parameter A is 50 and parameter B is 29, what is the expected result? (Sample Question #9)",
+      "options": {
+        "A": "Option A (79)",
+        "B": "Correct Answer for Q9",
+        "C": "Option C (21)",
+        "D": "Option D (-21)"
+      },
+      "correctAnswer": "B",
+      "explanation": "The correct answer is B because it follows the principles of Literature in Amharic.",
+      "tags": [
+        "literature",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Amharic",
+      "yearGc": 2022,
+      "topic": "Grammar",
+      "subtopic": "Subtopic for Grammar 10",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Amharic about Grammar. If parameter A is 32 and parameter B is 31, what is the expected result? (Sample Question #10)",
+      "options": {
+        "A": "Option A (63)",
+        "B": "Option B (992)",
+        "C": "Option C (1)",
+        "D": "Correct Answer for Q10"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Grammar in Amharic.",
+      "tags": [
+        "grammar",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Amharic",
+      "yearGc": 2023,
+      "topic": "Grammar",
+      "subtopic": "Subtopic for Grammar 11",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Amharic about Grammar. If parameter A is 20 and parameter B is 38, what is the expected result? (Sample Question #11)",
+      "options": {
+        "A": "Option A (58)",
+        "B": "Option B (760)",
+        "C": "Correct Answer for Q11",
+        "D": "Option D (18)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Grammar in Amharic.",
+      "tags": [
+        "grammar",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Amharic",
+      "yearGc": 2012,
+      "topic": "Grammar",
+      "subtopic": "Subtopic for Grammar 12",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Amharic about Grammar. If parameter A is 34 and parameter B is 37, what is the expected result? (Sample Question #12)",
+      "options": {
+        "A": "Option A (71)",
+        "B": "Option B (1258)",
+        "C": "Correct Answer for Q12",
+        "D": "Option D (3)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Grammar in Amharic.",
+      "tags": [
+        "grammar",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Amharic",
+      "yearGc": 2013,
+      "topic": "Grammar",
+      "subtopic": "Subtopic for Grammar 13",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Amharic about Grammar. If parameter A is 41 and parameter B is 31, what is the expected result? (Sample Question #13)",
+      "options": {
+        "A": "Option A (72)",
+        "B": "Option B (1271)",
+        "C": "Correct Answer for Q13",
+        "D": "Option D (-10)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Grammar in Amharic.",
+      "tags": [
+        "grammar",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Amharic",
+      "yearGc": 2020,
+      "topic": "Reading",
+      "subtopic": "Subtopic for Reading 14",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Amharic about Reading. If parameter A is 24 and parameter B is 17, what is the expected result? (Sample Question #14)",
+      "options": {
+        "A": "Option A (41)",
+        "B": "Option B (408)",
+        "C": "Option C (7)",
+        "D": "Correct Answer for Q14"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Reading in Amharic.",
+      "tags": [
+        "reading",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Economics",
+      "yearGc": 2014,
+      "topic": "Development",
+      "subtopic": "Subtopic for Development 1",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Economics about Development. If parameter A is 47 and parameter B is 38, what is the expected result? (Sample Question #1)",
+      "options": {
+        "A": "Option A (85)",
+        "B": "Correct Answer for Q1",
+        "C": "Option C (9)",
+        "D": "Option D (-9)"
+      },
+      "correctAnswer": "B",
+      "explanation": "The correct answer is B because it follows the principles of Development in Economics.",
+      "tags": [
+        "development",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Economics",
+      "yearGc": 2020,
+      "topic": "International Trade",
+      "subtopic": "Subtopic for International Trade 2",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Economics about International Trade. If parameter A is 41 and parameter B is 45, what is the expected result? (Sample Question #2)",
+      "options": {
+        "A": "Option A (86)",
+        "B": "Correct Answer for Q2",
+        "C": "Option C (-4)",
+        "D": "Option D (4)"
+      },
+      "correctAnswer": "B",
+      "explanation": "The correct answer is B because it follows the principles of International Trade in Economics.",
+      "tags": [
+        "international-trade",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Economics",
+      "yearGc": 2021,
+      "topic": "Microeconomics",
+      "subtopic": "Subtopic for Microeconomics 3",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Economics about Microeconomics. If parameter A is 45 and parameter B is 34, what is the expected result? (Sample Question #3)",
+      "options": {
+        "A": "Option A (79)",
+        "B": "Option B (1530)",
+        "C": "Option C (11)",
+        "D": "Correct Answer for Q3"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Microeconomics in Economics.",
+      "tags": [
+        "microeconomics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Economics",
+      "yearGc": 2011,
+      "topic": "Macroeconomics",
+      "subtopic": "Subtopic for Macroeconomics 4",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Economics about Macroeconomics. If parameter A is 25 and parameter B is 1, what is the expected result? (Sample Question #4)",
+      "options": {
+        "A": "Option A (26)",
+        "B": "Correct Answer for Q4",
+        "C": "Option C (24)",
+        "D": "Option D (-24)"
+      },
+      "correctAnswer": "B",
+      "explanation": "The correct answer is B because it follows the principles of Macroeconomics in Economics.",
+      "tags": [
+        "macroeconomics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Economics",
+      "yearGc": 2011,
+      "topic": "Development",
+      "subtopic": "Subtopic for Development 5",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Economics about Development. If parameter A is 31 and parameter B is 17, what is the expected result? (Sample Question #5)",
+      "options": {
+        "A": "Correct Answer for Q5",
+        "B": "Option B (527)",
+        "C": "Option C (14)",
+        "D": "Option D (-14)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Development in Economics.",
+      "tags": [
+        "development",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Economics",
+      "yearGc": 2011,
+      "topic": "International Trade",
+      "subtopic": "Subtopic for International Trade 6",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Economics about International Trade. If parameter A is 45 and parameter B is 7, what is the expected result? (Sample Question #6)",
+      "options": {
+        "A": "Option A (52)",
+        "B": "Option B (315)",
+        "C": "Option C (38)",
+        "D": "Correct Answer for Q6"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of International Trade in Economics.",
+      "tags": [
+        "international-trade",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Economics",
+      "yearGc": 2021,
+      "topic": "Microeconomics",
+      "subtopic": "Subtopic for Microeconomics 7",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Economics about Microeconomics. If parameter A is 11 and parameter B is 39, what is the expected result? (Sample Question #7)",
+      "options": {
+        "A": "Option A (50)",
+        "B": "Option B (429)",
+        "C": "Correct Answer for Q7",
+        "D": "Option D (28)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Microeconomics in Economics.",
+      "tags": [
+        "microeconomics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Economics",
+      "yearGc": 2010,
+      "topic": "Microeconomics",
+      "subtopic": "Subtopic for Microeconomics 8",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Economics about Microeconomics. If parameter A is 11 and parameter B is 10, what is the expected result? (Sample Question #8)",
+      "options": {
+        "A": "Option A (21)",
+        "B": "Option B (110)",
+        "C": "Correct Answer for Q8",
+        "D": "Option D (-1)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Microeconomics in Economics.",
+      "tags": [
+        "microeconomics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Economics",
+      "yearGc": 2013,
+      "topic": "Development",
+      "subtopic": "Subtopic for Development 9",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Economics about Development. If parameter A is 50 and parameter B is 47, what is the expected result? (Sample Question #9)",
+      "options": {
+        "A": "Option A (97)",
+        "B": "Option B (2350)",
+        "C": "Option C (3)",
+        "D": "Correct Answer for Q9"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Development in Economics.",
+      "tags": [
+        "development",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Economics",
+      "yearGc": 2013,
+      "topic": "Macroeconomics",
+      "subtopic": "Subtopic for Macroeconomics 10",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Economics about Macroeconomics. If parameter A is 47 and parameter B is 33, what is the expected result? (Sample Question #10)",
+      "options": {
+        "A": "Option A (80)",
+        "B": "Correct Answer for Q10",
+        "C": "Option C (14)",
+        "D": "Option D (-14)"
+      },
+      "correctAnswer": "B",
+      "explanation": "The correct answer is B because it follows the principles of Macroeconomics in Economics.",
+      "tags": [
+        "macroeconomics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Economics",
+      "yearGc": 2017,
+      "topic": "Development",
+      "subtopic": "Subtopic for Development 11",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Economics about Development. If parameter A is 38 and parameter B is 10, what is the expected result? (Sample Question #11)",
+      "options": {
+        "A": "Option A (48)",
+        "B": "Option B (380)",
+        "C": "Correct Answer for Q11",
+        "D": "Option D (-28)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Development in Economics.",
+      "tags": [
+        "development",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Economics",
+      "yearGc": 2017,
+      "topic": "Development",
+      "subtopic": "Subtopic for Development 12",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Economics about Development. If parameter A is 9 and parameter B is 14, what is the expected result? (Sample Question #12)",
+      "options": {
+        "A": "Option A (23)",
+        "B": "Option B (126)",
+        "C": "Correct Answer for Q12",
+        "D": "Option D (5)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Development in Economics.",
+      "tags": [
+        "development",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Economics",
+      "yearGc": 2010,
+      "topic": "Macroeconomics",
+      "subtopic": "Subtopic for Macroeconomics 13",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Economics about Macroeconomics. If parameter A is 45 and parameter B is 28, what is the expected result? (Sample Question #13)",
+      "options": {
+        "A": "Correct Answer for Q13",
+        "B": "Option B (1260)",
+        "C": "Option C (17)",
+        "D": "Option D (-17)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Macroeconomics in Economics.",
+      "tags": [
+        "macroeconomics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Economics",
+      "yearGc": 2019,
+      "topic": "Microeconomics",
+      "subtopic": "Subtopic for Microeconomics 14",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Economics about Microeconomics. If parameter A is 35 and parameter B is 5, what is the expected result? (Sample Question #14)",
+      "options": {
+        "A": "Option A (40)",
+        "B": "Correct Answer for Q14",
+        "C": "Option C (30)",
+        "D": "Option D (-30)"
+      },
+      "correctAnswer": "B",
+      "explanation": "The correct answer is B because it follows the principles of Microeconomics in Economics.",
+      "tags": [
+        "microeconomics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "History",
+      "yearGc": 2011,
+      "topic": "World History",
+      "subtopic": "Subtopic for World History 1",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for History about World History. If parameter A is 14 and parameter B is 41, what is the expected result? (Sample Question #1)",
+      "options": {
+        "A": "Option A (55)",
+        "B": "Option B (574)",
+        "C": "Option C (-27)",
+        "D": "Correct Answer for Q1"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of World History in History.",
+      "tags": [
+        "world-history",
+        "mock"
+      ]
+    },
+    {
+      "subject": "History",
+      "yearGc": 2016,
+      "topic": "Ancient History",
+      "subtopic": "Subtopic for Ancient History 2",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for History about Ancient History. If parameter A is 45 and parameter B is 41, what is the expected result? (Sample Question #2)",
+      "options": {
+        "A": "Option A (86)",
+        "B": "Option B (1845)",
+        "C": "Option C (4)",
+        "D": "Correct Answer for Q2"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Ancient History in History.",
+      "tags": [
+        "ancient-history",
+        "mock"
+      ]
+    },
+    {
+      "subject": "History",
+      "yearGc": 2010,
+      "topic": "Ethiopian History",
+      "subtopic": "Subtopic for Ethiopian History 3",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for History about Ethiopian History. If parameter A is 20 and parameter B is 32, what is the expected result? (Sample Question #3)",
+      "options": {
+        "A": "Option A (52)",
+        "B": "Option B (640)",
+        "C": "Correct Answer for Q3",
+        "D": "Option D (12)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Ethiopian History in History.",
+      "tags": [
+        "ethiopian-history",
+        "mock"
+      ]
+    },
+    {
+      "subject": "History",
+      "yearGc": 2013,
+      "topic": "Ancient History",
+      "subtopic": "Subtopic for Ancient History 4",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for History about Ancient History. If parameter A is 15 and parameter B is 3, what is the expected result? (Sample Question #4)",
+      "options": {
+        "A": "Option A (18)",
+        "B": "Option B (45)",
+        "C": "Option C (12)",
+        "D": "Correct Answer for Q4"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Ancient History in History.",
+      "tags": [
+        "ancient-history",
+        "mock"
+      ]
+    },
+    {
+      "subject": "History",
+      "yearGc": 2013,
+      "topic": "Ancient History",
+      "subtopic": "Subtopic for Ancient History 5",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for History about Ancient History. If parameter A is 4 and parameter B is 30, what is the expected result? (Sample Question #5)",
+      "options": {
+        "A": "Correct Answer for Q5",
+        "B": "Option B (120)",
+        "C": "Option C (-26)",
+        "D": "Option D (26)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Ancient History in History.",
+      "tags": [
+        "ancient-history",
+        "mock"
+      ]
+    },
+    {
+      "subject": "History",
+      "yearGc": 2015,
+      "topic": "Ancient History",
+      "subtopic": "Subtopic for Ancient History 6",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for History about Ancient History. If parameter A is 27 and parameter B is 34, what is the expected result? (Sample Question #6)",
+      "options": {
+        "A": "Correct Answer for Q6",
+        "B": "Option B (918)",
+        "C": "Option C (-7)",
+        "D": "Option D (7)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Ancient History in History.",
+      "tags": [
+        "ancient-history",
+        "mock"
+      ]
+    },
+    {
+      "subject": "History",
+      "yearGc": 2014,
+      "topic": "Ancient History",
+      "subtopic": "Subtopic for Ancient History 7",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for History about Ancient History. If parameter A is 3 and parameter B is 48, what is the expected result? (Sample Question #7)",
+      "options": {
+        "A": "Option A (51)",
+        "B": "Option B (144)",
+        "C": "Correct Answer for Q7",
+        "D": "Option D (45)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Ancient History in History.",
+      "tags": [
+        "ancient-history",
+        "mock"
+      ]
+    },
+    {
+      "subject": "History",
+      "yearGc": 2010,
+      "topic": "African History",
+      "subtopic": "Subtopic for African History 8",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for History about African History. If parameter A is 46 and parameter B is 24, what is the expected result? (Sample Question #8)",
+      "options": {
+        "A": "Option A (70)",
+        "B": "Option B (1104)",
+        "C": "Correct Answer for Q8",
+        "D": "Option D (-22)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of African History in History.",
+      "tags": [
+        "african-history",
+        "mock"
+      ]
+    },
+    {
+      "subject": "History",
+      "yearGc": 2011,
+      "topic": "Ethiopian History",
+      "subtopic": "Subtopic for Ethiopian History 9",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for History about Ethiopian History. If parameter A is 29 and parameter B is 1, what is the expected result? (Sample Question #9)",
+      "options": {
+        "A": "Option A (30)",
+        "B": "Correct Answer for Q9",
+        "C": "Option C (28)",
+        "D": "Option D (-28)"
+      },
+      "correctAnswer": "B",
+      "explanation": "The correct answer is B because it follows the principles of Ethiopian History in History.",
+      "tags": [
+        "ethiopian-history",
+        "mock"
+      ]
+    },
+    {
+      "subject": "History",
+      "yearGc": 2014,
+      "topic": "Ancient History",
+      "subtopic": "Subtopic for Ancient History 10",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for History about Ancient History. If parameter A is 35 and parameter B is 11, what is the expected result? (Sample Question #10)",
+      "options": {
+        "A": "Option A (46)",
+        "B": "Option B (385)",
+        "C": "Option C (24)",
+        "D": "Correct Answer for Q10"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Ancient History in History.",
+      "tags": [
+        "ancient-history",
+        "mock"
+      ]
+    },
+    {
+      "subject": "History",
+      "yearGc": 2012,
+      "topic": "African History",
+      "subtopic": "Subtopic for African History 11",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for History about African History. If parameter A is 35 and parameter B is 4, what is the expected result? (Sample Question #11)",
+      "options": {
+        "A": "Correct Answer for Q11",
+        "B": "Option B (140)",
+        "C": "Option C (31)",
+        "D": "Option D (-31)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of African History in History.",
+      "tags": [
+        "african-history",
+        "mock"
+      ]
+    },
+    {
+      "subject": "History",
+      "yearGc": 2012,
+      "topic": "Ancient History",
+      "subtopic": "Subtopic for Ancient History 12",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for History about Ancient History. If parameter A is 25 and parameter B is 48, what is the expected result? (Sample Question #12)",
+      "options": {
+        "A": "Option A (73)",
+        "B": "Correct Answer for Q12",
+        "C": "Option C (-23)",
+        "D": "Option D (23)"
+      },
+      "correctAnswer": "B",
+      "explanation": "The correct answer is B because it follows the principles of Ancient History in History.",
+      "tags": [
+        "ancient-history",
+        "mock"
+      ]
+    },
+    {
+      "subject": "History",
+      "yearGc": 2014,
+      "topic": "African History",
+      "subtopic": "Subtopic for African History 13",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for History about African History. If parameter A is 37 and parameter B is 24, what is the expected result? (Sample Question #13)",
+      "options": {
+        "A": "Option A (61)",
+        "B": "Option B (888)",
+        "C": "Correct Answer for Q13",
+        "D": "Option D (-13)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of African History in History.",
+      "tags": [
+        "african-history",
+        "mock"
+      ]
+    },
+    {
+      "subject": "History",
+      "yearGc": 2017,
+      "topic": "Ancient History",
+      "subtopic": "Subtopic for Ancient History 14",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for History about Ancient History. If parameter A is 35 and parameter B is 43, what is the expected result? (Sample Question #14)",
+      "options": {
+        "A": "Option A (78)",
+        "B": "Option B (1505)",
+        "C": "Option C (-8)",
+        "D": "Correct Answer for Q14"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Ancient History in History.",
+      "tags": [
+        "ancient-history",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Geography",
+      "yearGc": 2022,
+      "topic": "Human Geography",
+      "subtopic": "Subtopic for Human Geography 1",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Geography about Human Geography. If parameter A is 43 and parameter B is 25, what is the expected result? (Sample Question #1)",
+      "options": {
+        "A": "Option A (68)",
+        "B": "Correct Answer for Q1",
+        "C": "Option C (18)",
+        "D": "Option D (-18)"
+      },
+      "correctAnswer": "B",
+      "explanation": "The correct answer is B because it follows the principles of Human Geography in Geography.",
+      "tags": [
+        "human-geography",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Geography",
+      "yearGc": 2019,
+      "topic": "Physical Geography",
+      "subtopic": "Subtopic for Physical Geography 2",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Geography about Physical Geography. If parameter A is 2 and parameter B is 37, what is the expected result? (Sample Question #2)",
+      "options": {
+        "A": "Option A (39)",
+        "B": "Option B (74)",
+        "C": "Option C (-35)",
+        "D": "Correct Answer for Q2"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Physical Geography in Geography.",
+      "tags": [
+        "physical-geography",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Geography",
+      "yearGc": 2011,
+      "topic": "Map Reading",
+      "subtopic": "Subtopic for Map Reading 3",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Geography about Map Reading. If parameter A is 16 and parameter B is 23, what is the expected result? (Sample Question #3)",
+      "options": {
+        "A": "Correct Answer for Q3",
+        "B": "Option B (368)",
+        "C": "Option C (-7)",
+        "D": "Option D (7)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Map Reading in Geography.",
+      "tags": [
+        "map-reading",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Geography",
+      "yearGc": 2019,
+      "topic": "Human Geography",
+      "subtopic": "Subtopic for Human Geography 4",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Geography about Human Geography. If parameter A is 34 and parameter B is 27, what is the expected result? (Sample Question #4)",
+      "options": {
+        "A": "Option A (61)",
+        "B": "Option B (918)",
+        "C": "Correct Answer for Q4",
+        "D": "Option D (-7)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Human Geography in Geography.",
+      "tags": [
+        "human-geography",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Geography",
+      "yearGc": 2020,
+      "topic": "Map Reading",
+      "subtopic": "Subtopic for Map Reading 5",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Geography about Map Reading. If parameter A is 42 and parameter B is 4, what is the expected result? (Sample Question #5)",
+      "options": {
+        "A": "Option A (46)",
+        "B": "Option B (168)",
+        "C": "Option C (38)",
+        "D": "Correct Answer for Q5"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Map Reading in Geography.",
+      "tags": [
+        "map-reading",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Geography",
+      "yearGc": 2013,
+      "topic": "Economic Geography",
+      "subtopic": "Subtopic for Economic Geography 6",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Geography about Economic Geography. If parameter A is 47 and parameter B is 31, what is the expected result? (Sample Question #6)",
+      "options": {
+        "A": "Correct Answer for Q6",
+        "B": "Option B (1457)",
+        "C": "Option C (16)",
+        "D": "Option D (-16)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Economic Geography in Geography.",
+      "tags": [
+        "economic-geography",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Geography",
+      "yearGc": 2016,
+      "topic": "Human Geography",
+      "subtopic": "Subtopic for Human Geography 7",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Geography about Human Geography. If parameter A is 45 and parameter B is 30, what is the expected result? (Sample Question #7)",
+      "options": {
+        "A": "Correct Answer for Q7",
+        "B": "Option B (1350)",
+        "C": "Option C (15)",
+        "D": "Option D (-15)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Human Geography in Geography.",
+      "tags": [
+        "human-geography",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Geography",
+      "yearGc": 2014,
+      "topic": "Physical Geography",
+      "subtopic": "Subtopic for Physical Geography 8",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Geography about Physical Geography. If parameter A is 35 and parameter B is 33, what is the expected result? (Sample Question #8)",
+      "options": {
+        "A": "Option A (68)",
+        "B": "Correct Answer for Q8",
+        "C": "Option C (2)",
+        "D": "Option D (-2)"
+      },
+      "correctAnswer": "B",
+      "explanation": "The correct answer is B because it follows the principles of Physical Geography in Geography.",
+      "tags": [
+        "physical-geography",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Geography",
+      "yearGc": 2022,
+      "topic": "Economic Geography",
+      "subtopic": "Subtopic for Economic Geography 9",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Geography about Economic Geography. If parameter A is 9 and parameter B is 9, what is the expected result? (Sample Question #9)",
+      "options": {
+        "A": "Option A (18)",
+        "B": "Option B (81)",
+        "C": "Correct Answer for Q9",
+        "D": "Option D (0)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Economic Geography in Geography.",
+      "tags": [
+        "economic-geography",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Geography",
+      "yearGc": 2023,
+      "topic": "Map Reading",
+      "subtopic": "Subtopic for Map Reading 10",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Geography about Map Reading. If parameter A is 39 and parameter B is 13, what is the expected result? (Sample Question #10)",
+      "options": {
+        "A": "Option A (52)",
+        "B": "Correct Answer for Q10",
+        "C": "Option C (26)",
+        "D": "Option D (-26)"
+      },
+      "correctAnswer": "B",
+      "explanation": "The correct answer is B because it follows the principles of Map Reading in Geography.",
+      "tags": [
+        "map-reading",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Geography",
+      "yearGc": 2022,
+      "topic": "Human Geography",
+      "subtopic": "Subtopic for Human Geography 11",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Geography about Human Geography. If parameter A is 27 and parameter B is 4, what is the expected result? (Sample Question #11)",
+      "options": {
+        "A": "Correct Answer for Q11",
+        "B": "Option B (108)",
+        "C": "Option C (23)",
+        "D": "Option D (-23)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Human Geography in Geography.",
+      "tags": [
+        "human-geography",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Geography",
+      "yearGc": 2019,
+      "topic": "Economic Geography",
+      "subtopic": "Subtopic for Economic Geography 12",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Geography about Economic Geography. If parameter A is 26 and parameter B is 50, what is the expected result? (Sample Question #12)",
+      "options": {
+        "A": "Option A (76)",
+        "B": "Option B (1300)",
+        "C": "Correct Answer for Q12",
+        "D": "Option D (24)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Economic Geography in Geography.",
+      "tags": [
+        "economic-geography",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Geography",
+      "yearGc": 2022,
+      "topic": "Economic Geography",
+      "subtopic": "Subtopic for Economic Geography 13",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Geography about Economic Geography. If parameter A is 40 and parameter B is 1, what is the expected result? (Sample Question #13)",
+      "options": {
+        "A": "Option A (41)",
+        "B": "Option B (40)",
+        "C": "Option C (39)",
+        "D": "Correct Answer for Q13"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Economic Geography in Geography.",
+      "tags": [
+        "economic-geography",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Geography",
+      "yearGc": 2020,
+      "topic": "Map Reading",
+      "subtopic": "Subtopic for Map Reading 14",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Geography about Map Reading. If parameter A is 45 and parameter B is 28, what is the expected result? (Sample Question #14)",
+      "options": {
+        "A": "Correct Answer for Q14",
+        "B": "Option B (1260)",
+        "C": "Option C (17)",
+        "D": "Option D (-17)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Map Reading in Geography.",
+      "tags": [
+        "map-reading",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Civics",
+      "yearGc": 2012,
+      "topic": "Human Rights",
+      "subtopic": "Subtopic for Human Rights 1",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Civics about Human Rights. If parameter A is 18 and parameter B is 4, what is the expected result? (Sample Question #1)",
+      "options": {
+        "A": "Option A (22)",
+        "B": "Correct Answer for Q1",
+        "C": "Option C (14)",
+        "D": "Option D (-14)"
+      },
+      "correctAnswer": "B",
+      "explanation": "The correct answer is B because it follows the principles of Human Rights in Civics.",
+      "tags": [
+        "human-rights",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Civics",
+      "yearGc": 2011,
+      "topic": "Democracy",
+      "subtopic": "Subtopic for Democracy 2",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Civics about Democracy. If parameter A is 20 and parameter B is 17, what is the expected result? (Sample Question #2)",
+      "options": {
+        "A": "Option A (37)",
+        "B": "Option B (340)",
+        "C": "Correct Answer for Q2",
+        "D": "Option D (-3)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Democracy in Civics.",
+      "tags": [
+        "democracy",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Civics",
+      "yearGc": 2017,
+      "topic": "Ethics",
+      "subtopic": "Subtopic for Ethics 3",
+      "difficulty": "EASY",
+      "questionText": "This is a sample EASY question for Civics about Ethics. If parameter A is 21 and parameter B is 33, what is the expected result? (Sample Question #3)",
+      "options": {
+        "A": "Option A (54)",
+        "B": "Option B (693)",
+        "C": "Correct Answer for Q3",
+        "D": "Option D (12)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Ethics in Civics.",
+      "tags": [
+        "ethics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Civics",
+      "yearGc": 2021,
+      "topic": "Democracy",
+      "subtopic": "Subtopic for Democracy 4",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Civics about Democracy. If parameter A is 10 and parameter B is 2, what is the expected result? (Sample Question #4)",
+      "options": {
+        "A": "Option A (12)",
+        "B": "Correct Answer for Q4",
+        "C": "Option C (8)",
+        "D": "Option D (-8)"
+      },
+      "correctAnswer": "B",
+      "explanation": "The correct answer is B because it follows the principles of Democracy in Civics.",
+      "tags": [
+        "democracy",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Civics",
+      "yearGc": 2016,
+      "topic": "Human Rights",
+      "subtopic": "Subtopic for Human Rights 5",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Civics about Human Rights. If parameter A is 31 and parameter B is 43, what is the expected result? (Sample Question #5)",
+      "options": {
+        "A": "Option A (74)",
+        "B": "Option B (1333)",
+        "C": "Option C (-12)",
+        "D": "Correct Answer for Q5"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Human Rights in Civics.",
+      "tags": [
+        "human-rights",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Civics",
+      "yearGc": 2012,
+      "topic": "Ethics",
+      "subtopic": "Subtopic for Ethics 6",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Civics about Ethics. If parameter A is 50 and parameter B is 26, what is the expected result? (Sample Question #6)",
+      "options": {
+        "A": "Correct Answer for Q6",
+        "B": "Option B (1300)",
+        "C": "Option C (24)",
+        "D": "Option D (-24)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Ethics in Civics.",
+      "tags": [
+        "ethics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Civics",
+      "yearGc": 2012,
+      "topic": "Democracy",
+      "subtopic": "Subtopic for Democracy 7",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Civics about Democracy. If parameter A is 9 and parameter B is 16, what is the expected result? (Sample Question #7)",
+      "options": {
+        "A": "Option A (25)",
+        "B": "Option B (144)",
+        "C": "Correct Answer for Q7",
+        "D": "Option D (7)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Democracy in Civics.",
+      "tags": [
+        "democracy",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Civics",
+      "yearGc": 2017,
+      "topic": "Democracy",
+      "subtopic": "Subtopic for Democracy 8",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Civics about Democracy. If parameter A is 8 and parameter B is 19, what is the expected result? (Sample Question #8)",
+      "options": {
+        "A": "Option A (27)",
+        "B": "Correct Answer for Q8",
+        "C": "Option C (-11)",
+        "D": "Option D (11)"
+      },
+      "correctAnswer": "B",
+      "explanation": "The correct answer is B because it follows the principles of Democracy in Civics.",
+      "tags": [
+        "democracy",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Civics",
+      "yearGc": 2012,
+      "topic": "Human Rights",
+      "subtopic": "Subtopic for Human Rights 9",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Civics about Human Rights. If parameter A is 21 and parameter B is 17, what is the expected result? (Sample Question #9)",
+      "options": {
+        "A": "Option A (38)",
+        "B": "Correct Answer for Q9",
+        "C": "Option C (4)",
+        "D": "Option D (-4)"
+      },
+      "correctAnswer": "B",
+      "explanation": "The correct answer is B because it follows the principles of Human Rights in Civics.",
+      "tags": [
+        "human-rights",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Civics",
+      "yearGc": 2023,
+      "topic": "Constitution",
+      "subtopic": "Subtopic for Constitution 10",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Civics about Constitution. If parameter A is 16 and parameter B is 7, what is the expected result? (Sample Question #10)",
+      "options": {
+        "A": "Correct Answer for Q10",
+        "B": "Option B (112)",
+        "C": "Option C (9)",
+        "D": "Option D (-9)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Constitution in Civics.",
+      "tags": [
+        "constitution",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Civics",
+      "yearGc": 2013,
+      "topic": "Constitution",
+      "subtopic": "Subtopic for Constitution 11",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Civics about Constitution. If parameter A is 39 and parameter B is 8, what is the expected result? (Sample Question #11)",
+      "options": {
+        "A": "Correct Answer for Q11",
+        "B": "Option B (312)",
+        "C": "Option C (31)",
+        "D": "Option D (-31)"
+      },
+      "correctAnswer": "A",
+      "explanation": "The correct answer is A because it follows the principles of Constitution in Civics.",
+      "tags": [
+        "constitution",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Civics",
+      "yearGc": 2018,
+      "topic": "Ethics",
+      "subtopic": "Subtopic for Ethics 12",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Civics about Ethics. If parameter A is 28 and parameter B is 8, what is the expected result? (Sample Question #12)",
+      "options": {
+        "A": "Option A (36)",
+        "B": "Option B (224)",
+        "C": "Correct Answer for Q12",
+        "D": "Option D (-20)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Ethics in Civics.",
+      "tags": [
+        "ethics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Civics",
+      "yearGc": 2019,
+      "topic": "Ethics",
+      "subtopic": "Subtopic for Ethics 13",
+      "difficulty": "HARD",
+      "questionText": "This is a sample HARD question for Civics about Ethics. If parameter A is 45 and parameter B is 14, what is the expected result? (Sample Question #13)",
+      "options": {
+        "A": "Option A (59)",
+        "B": "Option B (630)",
+        "C": "Option C (31)",
+        "D": "Correct Answer for Q13"
+      },
+      "correctAnswer": "D",
+      "explanation": "The correct answer is D because it follows the principles of Ethics in Civics.",
+      "tags": [
+        "ethics",
+        "mock"
+      ]
+    },
+    {
+      "subject": "Civics",
+      "yearGc": 2016,
+      "topic": "Ethics",
+      "subtopic": "Subtopic for Ethics 14",
+      "difficulty": "MEDIUM",
+      "questionText": "This is a sample MEDIUM question for Civics about Ethics. If parameter A is 12 and parameter B is 35, what is the expected result? (Sample Question #14)",
+      "options": {
+        "A": "Option A (47)",
+        "B": "Option B (420)",
+        "C": "Correct Answer for Q14",
+        "D": "Option D (23)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The correct answer is C because it follows the principles of Ethics in Civics.",
+      "tags": [
+        "ethics",
+        "mock"
+      ]
+    }
+  ]
+}
